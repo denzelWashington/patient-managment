@@ -1,0 +1,28 @@
+### GET Get all patinets
+GET http://localhost:4040/api/patients
+
+### POST Save Patient
+POST http://localhost:4040/api/patient
+Content-Type: application/json
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12",
+  "registeredDate": "2025-10-12"
+}
+
+### PUT update Patient
+PUT http://localhost:4040/api/patient/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui1@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12"
+}
+
+### DELETE delete patient
+DELETE http://localhost:4040/api/patient/123e4567-e89b-12d3-a456-426614174000

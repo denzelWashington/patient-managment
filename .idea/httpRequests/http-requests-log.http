@@ -1,0 +1,426 @@
+DELETE http://localhost:4040/api/patient/123e4567-e89b-12d3-a456-426614174000
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+###
+
+DELETE http://localhost:4040/api/patient/123e4567-e89b-12d3-a456-426614174000
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2025-11-10T115149.405.json
+
+###
+
+DELETE http://localhost:4040/api/patient/123e4567-e89b-12d3-a456-426614174000
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2025-11-10T115125.405.json
+
+###
+
+PUT http://localhost:4040/api/patient/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+Content-Length: 128
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12"
+}
+
+<> 2025-11-10T112722.500.json
+
+###
+
+PUT http://localhost:4040/api/patient/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+Content-Length: 128
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12"
+}
+
+<> 2025-11-10T112716.500.json
+
+###
+
+POST http://localhost:4040/api/patient
+Content-Type: application/json
+Content-Length: 162
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12",
+  "registeredDate": "2025-10-12"
+}
+
+<> 2025-11-10T112712.200.json
+
+###
+
+GET http://localhost:4040/api/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-10T112709.200.json
+
+###
+
+PUT http://localhost:4040/api/patient/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+Content-Length: 128
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12"
+}
+
+<> 2025-11-10T110742.500.json
+
+###
+
+PUT http://localhost:4040/api/patient/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+Content-Length: 128
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12"
+}
+
+<> 2025-11-10T110422.500.json
+
+###
+
+PUT http://localhost:4040/api/patient/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+Content-Length: 128
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12"
+}
+
+<> 2025-11-10T110415.500.json
+
+###
+
+POST http://localhost:4040/api/patient
+Content-Type: application/json
+Content-Length: 162
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12",
+  "registeredDate": "2025-10-12"
+}
+
+<> 2025-11-10T110405.200.json
+
+###
+
+PUT http://localhost:4040/api/patient/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+Content-Length: 128
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12"
+}
+
+<> 2025-11-10T110344.500.json
+
+###
+
+PUT http://localhost:4040/api/patient/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+Content-Length: 128
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12"
+}
+
+<> 2025-11-10T105301.400.json
+
+###
+
+POST http://localhost:4040/api/patient
+Content-Type: application/json
+Content-Length: 128
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12"
+}
+
+<> 2025-11-10T105234.400.json
+
+###
+
+PUT http://localhost:4040/api/patient/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+Content-Length: 128
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12"
+}
+
+<> 2025-11-10T105201.400.json
+
+###
+
+PUT http://localhost:4040/api/patient/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+Content-Length: 129
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12",
+}
+
+<> 2025-11-10T105154.400.json
+
+###
+
+PUT http://localhost:4040/api/patient/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+Content-Length: 162
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12",
+  "registeredDate": "2025-08-12"
+}
+
+<> 2025-11-10T105150.200.json
+
+###
+
+PUT http://localhost:4040/api/patient/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+Content-Length: 128
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12"
+}
+
+<> 2025-11-10T104533.400.json
+
+###
+
+PUT http://localhost:4040/api/patient/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+Content-Length: 128
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12"
+}
+
+<> 2025-11-10T104531.400.json
+
+###
+
+PUT http://localhost:4040/api/patient/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+Content-Length: 89
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12"
+}
+
+<> 2025-11-10T104133.400.json
+
+###
+
+PUT http://localhost:4040/api/patient/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+Content-Length: 128
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12"
+}
+
+<> 2025-11-10T103948.400.json
+
+###
+
+POST http://localhost:4040/api/patient
+Content-Type: application/json
+Content-Length: 128
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12"
+}
+
+<> 2025-11-09T152151.500.json
+
+###
+
+POST http://localhost:4040/api/patient
+Content-Type: application/json
+Content-Length: 128
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12"
+}
+
+<> 2025-11-09T152118.200.json
+
+###
+
+POST http://localhost:4040/api/patient
+Content-Type: application/json
+Content-Length: 128
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "name": "Sboui Wassim",
+  "email": "wassim.sboui@example.com",
+  "address": "Rue Pradier 6",
+  "dateOfBirth": "1986-08-12"
+}
+
+<> 2025-11-09T151927.200.json
+
+###
+
+GET http://localhost:4040/api/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-09T150932.500.json
+
+###
+
+GET http://localhost:4040/api/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-08T113604.200.json
+
+###
+
+GET http://localhost:4040/api/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2025-11-08T113040.200.json
+
+###
+
