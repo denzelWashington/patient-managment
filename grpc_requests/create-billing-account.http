@@ -1,0 +1,11 @@
+### GET request to example server
+GRPC http://localhost:9090/Billing_service/CreateBillingAccount
+Content-Type: application/json
+
+{
+  "patientId": "1é34",
+  "name": "Joe Doe",
+  "email": "joe.doe@gmail.com"
+}
+
+###
