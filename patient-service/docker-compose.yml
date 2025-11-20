@@ -1,14 +1,14 @@
-version: "3.9"
 services:
   postgres:
     image: postgres
     ports:
-      - 5432:5432
+      - 5000:5432
     environment:
       POSTGRES_USER: myuser
       POSTGRES_PASSWORD: mypassword
       POSTGRES_DB: patientdb
-
+    networks:
+      - internal
   patient-service:
     image: patient-service
     depends_on:
@@ -17,5 +17,10 @@ services:
       - 4041:4041
     environment:
       SPRING_PROFILES_ACTIVE: dev
+    networks:
+      - internal
+
+networks:
+  internal:
 
 
