@@ -1,6 +1,7 @@
 services:
   postgres:
     image: postgres
+    container_name: postgres
     ports:
       - 5000:5432
     environment:
@@ -10,13 +11,26 @@ services:
     networks:
       - internal
   patient-service:
+    build: ./patient-service
     image: patient-service
+    container_name: patient-service
     depends_on:
       - postgres
     ports:
       - 4041:4041
     environment:
       SPRING_PROFILES_ACTIVE: dev
+      BILLING_SERVICE_ADDRESS: billing-service
+      BILLING_SERVICE_GRPC_PORT: 9091
+    networks:
+      - internal
+  billing-service:
+    build: ./billing-service
+    image: billing-service
+    container_name: billing-service
+    ports:
+      - 4050:4050
+      - 9091:9091
     networks:
       - internal
 

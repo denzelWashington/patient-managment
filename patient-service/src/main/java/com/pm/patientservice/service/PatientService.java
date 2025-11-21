@@ -4,6 +4,7 @@ import com.pm.patientservice.dto.PatientRequestDTO;
 import com.pm.patientservice.dto.PatientResponseDTO;
 import com.pm.patientservice.exceptions.EmailAlreadyExistsException;
 import com.pm.patientservice.exceptions.PatientDoesNotExist;
+import com.pm.patientservice.grpc.BillingServiceGrpcClient;
 import com.pm.patientservice.mappers.PatientMapper;
 import com.pm.patientservice.model.Patient;
 import com.pm.patientservice.repositories.PatientRepository;
@@ -18,10 +19,13 @@ public class PatientService {
 
     private final PatientRepository patientRepository;
     private final PatientMapper patientMapper;
+    private final BillingServiceGrpcClient billingServiceGrpcClient;
 
-    PatientService(PatientRepository patientRepository, PatientMapper patientMapper) {
+    PatientService(PatientRepository patientRepository, PatientMapper patientMapper,
+                   BillingServiceGrpcClient billingServiceGrpcClient) {
         this.patientRepository = patientRepository;
         this.patientMapper = patientMapper;
+        this.billingServiceGrpcClient = billingServiceGrpcClient;
     }
 
     public List<PatientResponseDTO> getAllPatients() {
@@ -37,6 +41,8 @@ public class PatientService {
 
         if (!patientRepository.existsByEmail(patientRequestDTO.getEmail())) {
             patientRepository.save(p);
+            billingServiceGrpcClient.createBillingAccount("11", patientRequestDTO.getName(),
+                    patientRequestDTO.getEmail());
             return patientMapper.toPatientResponseDTO(p);
         } else {
             throw new EmailAlreadyExistsException("l'email exist dans la base de donnée " + patientRequestDTO.getEmail());
