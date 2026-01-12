@@ -38,4 +38,7 @@ public class GlobalExceptionHandler {
         errors.put("uuid", ex.getMessage());
         return ResponseEntity.badRequest().body(errors);
     }
+
+
+
 }
